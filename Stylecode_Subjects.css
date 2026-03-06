@@ -1,0 +1,496 @@
+header {
+    background-color: white;
+}
+
+/*for logo(up) */
+.logos{
+	max-width:10000px;
+	display:Flex;
+	justify-content:space-evenly;
+	gap:900px;
+}
+img {
+	max-width:255px;
+}
+
+/* Navigation Bar */
+.container {
+    display: flex;
+	position: sticky;
+	align-items: center;
+	justify-content: center;
+	background-color:#2d6c7d;
+	border: 20px;
+	padding: 12px;
+	z-index: 1000;
+	top: 0;
+}
+
+nav {
+    display: flex;
+	position: sticky;
+	font-family: Times-New-Roman;
+	font-size: 14px;
+	list-style: none;
+    gap: 100px;
+	position: sticky;
+}
+
+a:link, a:visited, a:hover, a:active {
+	text-decoration: none;
+  	color: white;
+}
+
+/*Output*/
+body {
+	margin:0; 
+	height:1000px;
+	background-image: url("");
+	 background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+	
+ }
+ .titles {
+	display:flex;
+	justify-content:center;
+	background-color:#093560;
+	margin-bottom:10px;
+	padding:12px;
+	font-size:19px;
+	color:white;
+	margin-top:0;
+	margin-bottom:0;
+}
+
+/*SUBJECTS*/
+.Subjs {
+	height:787px;
+	padding:159Apx;
+	padding-top:1px;
+	padding-bottom:30px;
+	font-size:19px;
+	text-align:center;
+	background-image: 
+    linear-gradient(
+    rgba(0, 0, 0, 0.4), 
+    rgba(0, 0, 0, 0.4)
+        ),
+        url("test.jpg");	
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+}
+
+.subj_container {
+	margin-top:110px;
+	display:grid;
+	grid-auto-flow:column;
+	overflow-x:auto;
+	overflow-y:visible;
+	padding:30px;
+	padding-bottom:30px;
+	gap:30px;
+	scroll-snap-type:x mandatory;
+	scroll-behavior:smooth;
+}
+	.subj_container::-webkit-scrollbar {
+		height:6px;
+	}
+
+		.news_container::-webkit-scrollbar-track {
+			background:transparent;
+		}
+
+			.subj_container::-webkit-scrollbar-thumb {
+				background:rgba(255,255,255,0.6);
+				border-radius:50px;
+				transition:0.3s ease;
+			}
+
+				.subj_container::-webkit-scrollbar-thumb:hover {
+					background:rgba(0,0,0,0.55);
+				}
+
+					.subj_container > div {
+						scroll-snap-align:start;
+					}
+.subj_card {
+	display:inline-block;
+	z-index:100;
+	margin-left:20px;
+	height:150px;
+	width:260px;
+	border:2px solid rgba(0, 0, 0, 0.12);
+	border-radius:10px;
+	background-color:rgba(255, 255, 255,0.90);
+	box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s ease, box-shadow 0.3s ease;
+	align-content:center;
+	font-family:arial;
+	font-weight:bold;
+}
+
+.subj_card:hover {
+	transform:scale(1.05);
+	box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+.subj-text {
+	margin-top:120px;
+	width:820px;
+	font-size:20px;
+	font-family: Calibri;
+	text-align:justify;
+	text-justify: inter-character;
+	word-wrap:break-word;
+	word-spacing:5px;
+	font-weight:bold;
+	color:white;
+	margin-left:170px;
+	background-color:rgba(30,30,55,0.8);
+	padding:10px;
+	border-radius:10px;
+}
+
+
+
+/*FACILITIES*/
+.facilities {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.clinic {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.principal {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.registrar {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.finance {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.bookstore {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.function1 {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+.canteen1 {
+	background-image: url("Veranda.jpg");
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+
+
+/*1ST TO 4TH FLOOR TITLES*/
+.titles {
+	justify-content: center;
+	align-items: center;
+	width: 25%;
+	margin: auto;
+	padding: 5px;
+	margin-bottom: 15px;
+	border-radius: 50px;
+	box-shadow: 0 0 25px rgba(0, 100, 150, 0.8);
+	font-size: 20px;
+	text-shadow: 0px 2px 0px black;
+	background: rgba(0, 70, 150, 0.7);
+	animation-name: fadeInUp;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-fill-mode: forwards;
+	opacity: 0;
+}
+
+/*1ST FLOOR*/
+.Grid_containerFirst {
+	display: grid;
+	grid-auto-flow: column;
+	grid-template-columns: repeat;
+	grid-template-areas:
+	"box-2 box-2 box-2 box-2"
+	"box-1 box-3 box-4 box-5"
+	"box-6 box-6 box-7 box-7";
+	justify-content: center;
+	align-content: center;
+	align-items: center;
+	width: 60%;
+	margin: auto;
+	margin-bottom: 50px;
+	padding: 10px;
+	padding-bottom: 10px;
+	gap: 15px;
+	border-radius: 30px;
+	background: rgba(100, 100, 100, 0.5);
+	animation-name: fadeInUp;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-fill-mode: forwards;
+	opacity: 0;
+}
+.grid-buttonFirst {
+	justify-content: center;
+	text-align: center;
+	font-size: 20px;
+	width: 100%;
+	padding: 2em;
+	cursor: pointer;
+	border-radius: 20px;
+	box-sizing: border-box;
+	box-shadow: 0 5px 0 rgba(30, 30, 30, 0.5);
+	font-size: 25px;
+	text-shadow: 0px 0px 5px black;
+	background-color: rgba(90, 30, 20, 0.8);
+	color: white;
+	transition: 0.5s;
+}
+
+.grid-buttonFirst:hover {
+	background-color: rgba(80, 30, 20, 1);
+	transform: translateY(-5px);
+	cursor: pointer;
+}
+
+.grid-buttonFirst:active {
+	transform: translateY(1px);
+}
+
+/*2ND FLOOR*/
+.Grid_containerSecond {
+	display:grid;
+	grid-auto-flow:column;
+	grid-template-columns: repeat;
+	grid-template-areas:
+	"box-4 box-4 box-4 box-4"
+	"box-1 box-3 box-2 box-5"
+	"box-6 box-6 box-6 box-6";
+	justify-content: center;
+	align-content: center;
+	align-items: center;
+	width: 60%;
+	margin: auto;
+	margin-bottom: 50px;
+	padding: 10px;
+	padding-bottom: 10px;
+	gap: 15px;
+	border-radius: 30px;
+	background: rgba(100, 100, 100, 0.5);
+	animation-name: fadeInUp;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-fill-mode: forwards;
+	opacity: 0;
+}
+.grid-buttonSecond {
+	justify-content: center;
+	text-align: center;
+	font-size: 20px;
+	width: 100%;
+	padding: 2em;
+	cursor: pointer;
+	border-radius: 20px;
+	box-sizing: border-box;
+	box-shadow: 0 5px 0 rgba(30, 30, 30, 0.5);
+	font-size: 25px;
+	text-shadow: 0px 0px 5px black;
+	background-color: rgba(90, 30, 20, 0.8);
+	color: white;
+	transition: 0.5s;
+}
+
+.grid-buttonSecond:hover {
+	background-color: rgba(80, 30, 20, 1);
+	transform: translateY(-5px);
+	cursor: pointer;
+}
+
+.grid-buttonSecond:active {
+	transform: translateY(1px);
+}
+
+/*3RD FLOOR*/
+.Grid_containerThird {
+	display:grid;
+	grid-auto-flow:column;
+	grid-template-columns: repeat;
+	grid-template-areas:
+	"box-3 box-3 box-2 box-2"
+	"box-1 box-1 box-1 box-1";
+	justify-content: center;
+	align-content: center;
+	align-items: center;
+	width: 60%;
+	margin: auto;
+	margin-bottom: 50px;
+	padding: 10px;
+	padding-bottom: 10px;
+	gap: 15px;
+	border-radius: 30px;
+	background: rgba(100, 100, 100, 0.5);
+	animation-name: fadeInUp;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-fill-mode: forwards;
+	opacity: 0;
+}
+.grid-buttonThird {
+	justify-content: center;
+	text-align: center;
+	font-size: 20px;
+	width: 100%;
+	padding: 2em;
+	cursor: pointer;
+	border-radius: 20px;
+	box-sizing: border-box;
+	box-shadow: 0 5px 0 rgba(30, 30, 30, 0.5);
+	font-size: 25px;
+	text-shadow: 0px 0px 5px black;
+	background-color: rgba(90, 30, 20, 0.8);
+	color: white;
+	transition: 0.5s;
+}
+
+.grid-buttonThird:hover {
+	background-color: rgba(80, 30, 20, 1);
+	transform: translateY(-5px);
+	cursor: pointer;
+}
+
+.grid-buttonThird:active {
+	transform: translateY(1px);
+}
+
+/*4TH FLOOR*/
+.Grid_containerFourth {
+	display:grid;
+	grid-auto-flow:column;
+	grid-template-columns: repeat;
+	grid-template-areas:
+	"box-1 box-1 box-2 box-2"
+	"box-3 box-3 box-4 box-4";
+	justify-content: center;
+	align-content: center;
+	align-items: center;
+	width: 60%;
+	margin: auto;
+	margin-bottom: 50px;
+	padding: 10px;
+	padding-bottom: 10px;
+	gap: 15px;
+	border-radius: 30px;
+	background: rgba(100, 100, 100, 0.5);
+	animation-name: fadeInUp;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-fill-mode: forwards;
+	opacity: 0;
+}
+.grid-buttonFourth {
+	justify-content: center;
+	text-align: center;
+	font-size: 20px;
+	width: 100%;
+	padding: 2em;
+	cursor: pointer;
+	border-radius: 20px;
+	box-sizing: border-box;
+	box-shadow: 0 5px 0 rgba(30, 30, 30, 0.5);
+	font-size: 25px;
+	text-shadow: 0px 0px 5px black;
+	background-color: rgba(90, 30, 20, 0.8);
+	color: white;
+	transition: 0.5s;
+}
+
+.grid-buttonFourth:hover {
+	background-color: rgba(80, 30, 20, 1);
+	transform: translateY(-5px);
+	cursor: pointer;
+}
+
+.grid-buttonFourth:active {
+	transform: translateY(1px);
+}
+
+/*Facilities Descriptions*/
+.description {
+	font-family: Georgia, serif;
+	font-size: 25px;
+	text-shadow: 0px 2px 0px black;
+	color: white;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/*Contact*/
+.Grid_container3 {
+	display: grid;
+	grid-auto-columns: 250px 250px;
+	grid-auto-rows: 110px;
+	grid-template-areas:
+	"box-1 box-1 box-2 box-2"
+	"box-1 box-1 box-2 box-2"
+	"box-1 box-1 box-3 box-3"
+	"box-1 box-1 box-4 box-4";
+	gap: 3em;
+	margin-top:90px;
+	margin-left:20px;
+	justify-content:center;	
+}
+.Box{
+	background-color: white;
+	color: black;
+	padding: 2em;
+	border: none;
+	border-radius:8px; 
+	cursor: pointer; 
+	text-align: start;
+	width: 100%; 
+	box-sizing: border-box;
+	font-weight:bold;
+	
+
+}
+

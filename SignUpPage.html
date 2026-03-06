@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> Sign Up </title>
+	<style>
+		* { 
+			margin: 0; 
+			padding: 0; 
+			box-sizing: border-box;
+			animation-name: fadeInUp;
+			animation-duration: 1s;
+			animation-timing-function: ease-out;
+			animation-fill-mode: forwards;
+			opacity: 0;
+	}
+
+		body {
+			display: flex;
+			height: 100vh;
+			font-family: Georgia, serif;
+			color: white;
+			background: url('DiocesanShrine.jpg') no-repeat center;
+			background-position: center center;
+			background-attachment: fixed;
+			background-repeat: no-repeat;
+			background-size: cover;
+
+	}
+
+
+
+	/*NSDAPS Logo*/
+		.header {
+			position: fixed;
+			top: 2vh;
+			left: 55vw;
+			width: 10vw;
+			height: auto;
+			z-index: 1000;
+	} 
+		.logo { 
+			height: 9vh; 
+	}
+
+
+
+	/*Promo Tab*/
+		.container {
+			display: flex;
+			width: 100%;
+	}
+		.promo {
+			display: flex;
+			flex: 1;
+			flex-direction: column;
+			justify-content: center;
+			padding: 50px;
+			color: #fff;
+			animation-name: fadeInUp;
+			animation-duration: 1s;
+			animation-timing-function: ease-out;
+			animation-fill-mode: forwards;
+			opacity: 0;
+	}
+		.promo h1 {
+			margin-bottom: 10px;
+			font-size: 35px;
+			text-shadow: 2px 2px gray;
+			color: #fff;
+	}
+
+
+
+	/*Sign-Up Tab*/
+		.form {
+			display: flex;
+			flex: 1;
+			align-items: center;
+			justify-content: center;
+			border-radius: 50px 0 0 50px;
+			color: black;
+			background: rgba(255, 255, 255, 0.7);
+			animation-name: fadeInUp;
+			animation-duration: 1s;
+			animation-timing-function: ease-out;
+			animation-fill-mode: forwards;
+			opacity: 0;
+	}
+		form {
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+			max-width: 355px;
+			gap: 8px;
+	}
+
+
+
+	/*"I AM AN ARANZAN, I CARE!" Text*/
+		h2 {
+			text-align: center;
+			font-size: 23px;
+			text-shadow: 1px 1px gray;
+			color: #5696fc;
+	}
+
+
+
+	/*"Personal Information"*/
+		input, button {
+			padding: 8px;
+			border: 2px solid gray;
+			border-radius: 15px;
+			font-size: 15px;
+	}
+
+
+
+	/*"SIGNUP" Button*/
+		button {
+			border: none;
+			cursor: pointer;
+			transition: 0.5s;
+			text-shadow: 1px 1px gray;
+			color: #E5E5E5;
+			background: #778ca4;
+			font-size: 18px;
+	}
+		button:hover {
+			background: #313c45;
+	}
+
+		.footer {
+			justify-content: center;
+			text-align: center;
+			font-size: 15px;
+			color: black;
+	}
+
+		.footer a {
+			text-decoration: none;
+	}
+
+	@keyframes fadeInUp {
+		from {
+			opacity: 0;
+			transform: translateY(20px);
+	}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+	}
+	</style>
+</head>
+<body>
+	<header class="header">
+	<img src="NSDAPS.png" alt="Company Logo" class="logo">
+	</header>
+	
+  <div class="container">
+    <section class="promo">
+      <h1> Hello, Aranzan! </h1>
+    </section>
+
+    <section class="form">
+      <form id="SignUpForm">
+		<h2> I AM AN ARANZAN, I CARE! </h2>
+		<input type="firstname" id="firstname" placeholder="First Name" required>
+		<input type="lastname" id="lastname" placeholder="Last Name" required>
+		<input type="middlename" id="middlename" placeholder="Middle Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+			
+		<select id="section" name="section">
+			<option value+"9A">Grade 7A - St. Bernard </option>
+			<option value+"9A">Grade 7B - St. Maximilian Kolbe </option>
+			<option value+"9A">Grade 7C - St. Bernadeth Subirous </option>
+			<option value+"9A">Grade 7D - St. Catherine Laboure </option>
+			<option value+"9A">Grade 7E - St. John Diego </option>
+			<option value+"9A">Grade 8A - St. Andrew Kim Taegon </option>
+			<option value+"9A">Grade 8B - St. Paul Miki </option>
+			<option value+"9A">Grade 8C - St. Lorenzo Ruiz de Manila </option>
+			<option value+"9A">Grade 8D - St. Ezekiel Moreno </option>
+			<option value+"9A">Grade 8E - St. Pedro Bautista </option>
+			<option value+"9A">Grade 8F - St. Dominic Savio </option>
+			<option value+"9A">Grade 9A - St. Claire of Assisi </option>
+			<option value+"9A">Grade 9B - St. Rose of Lima </option>
+			<option value+"9A">Grade 9C - St. Ignatius of Loyola </option>
+			<option value+"9A">Grade 9D - St. Vincent De Paul </option>
+			<option value+"9A">Grade 9E - St Thomas Aquinas </option>
+			<option value+"9A">Grade 10A - St. Theresa of Calcutta </option>
+			<option value+"9A">Grade 10B - St. Arnold Janssen </option>
+			<option value+"9A">Grade 10C - St. Padre Pio </option>
+			<option value+"9A">Grade 10D - St. Hannibal Maria de Francia </option>
+			<option value+"9A">Grade 10E - St. Marie Eugenie de Milleret </option>
+		</select>
+		
+        <button type="submit"> SIGNUP </button>
+		<p class="footer"> Already have an account? <a href="LoginPage.html"> Login </a> </p>
+        </div>
+      </form>
+    </section>
+  </div>
+	<script>
+		document.getElementById('SignUpForm').addEventListener('submit', e => {
+		e.preventDefault();
+			const firstname = document.getElementById('firstname').value.trim();
+			const lastname = document.getElementById('lastname').value.trim();
+			const middlename = document.getElementById('middlename').value.trim();
+			const email = document.getElementById('email').value.trim();
+			const password = document.getElementById('password').value.trim();
+			const section = document.getElementById('section').value.trim();
+
+			if (!email || !password) {
+		alert("Please fill in all fields.");
+			return;
+	}
+
+			if (password.length < 8) {
+		alert("Password must be at least 8 characters.");
+			return;
+	}
+
+		alert("Sign-Up successful!");
+		window.location.href = "Q4 Home.html";
+	});
+	</script>
+</body>
+</html>

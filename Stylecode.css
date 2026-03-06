@@ -1,0 +1,304 @@
+header {
+	rgba(255, 255, 255, 1);
+}
+
+/*for logo(up) */
+
+.logos{
+	display:Flex;
+	justify-content:space-evenly;
+	gap:900px;
+}
+img {
+	max-width:250px;
+}
+
+h1 {
+	margin-left: 180px;
+	font-size:28px;
+	color: white;
+
+}
+p {	text-align:justify;
+	text-justify: inter-character;
+	word-wrap:break-word;
+	font-size:17px;
+	margin-bottom:200px;}
+	
+
+
+/* Navigation Bar */
+.container {
+    display: flex;
+	position: sticky;
+	align-items: center;
+	justify-content: center;
+	background-color:#2d6c7d;
+	border: 20px;
+	padding: 12px;
+	z-index: 1000;
+	top: 0;
+}
+
+nav {
+    display: flex;
+	position: sticky;
+	font-family: Times-New-Roman;
+	font-size: 14px;
+	list-style: none;
+    gap: 100px;
+}
+
+a:link, a:visited, a:hover, a:active {
+	text-decoration: none;
+  	color: white;
+	position: sticky;
+}
+
+/*Output*/
+body {
+	margin: 0;
+	height: 3000px;	
+}
+button {
+	padding:5px;
+	
+}
+button:active {
+	transform: translateY(1px);
+}
+.Background {
+    height: 90vh;
+    background-image: 
+    linear-gradient(
+    rgba(0, 0, 0, 0.4), 
+    rgba(0, 0, 0, 0.4)
+        ),
+        url("test.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+	
+}
+
+.Seperator {
+	background-color: #093560;
+	color: white;
+	font-weight: bold;
+	font-size: 18px;
+	height: 135px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	margin-bottom:20px;
+}
+.titles {
+	display:flex;
+	justify-content:center;
+	background-color:#093560;
+	margin-bottom:10px;
+	padding:12px;
+	font-size:19px;
+	color:white;
+	margin-top:0;
+}
+
+
+/*NEWS*/
+.news {
+	height:680px;
+	padding:190px;
+	padding-top:30px;
+	padding-bottom:10px;
+	font-size:19px;
+	text-align:center;
+	background-image: linear-gradient(
+	rgba(255, 255, 255, 1),
+	rgba(205, 205, 205, 0.7), 
+	rgba(255, 255, 255, 0.5)
+	),
+	url("Church_blur.jpg");
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+}
+
+.news_container {
+	margin-top:40px;
+	display:grid;
+	grid-auto-flow:column;
+	overflow-x:auto;
+	overflow-y:visible;
+	padding:30px;
+	padding-bottom:40px;
+	gap:30px;
+	scroll-snap-type:x mandatory;
+	scroll-behavior:smooth;
+}
+
+	.news_container::-webkit-scrollbar {
+		height:6px;
+	}
+
+		.news_container::-webkit-scrollbar-track {
+			background:transparent;
+		}
+
+			.news_container::-webkit-scrollbar-thumb {
+				background:rgba(0,0,0,0.3);
+				border-radius:50px;
+				transition:0.3s ease;
+			}
+
+				.news_container::-webkit-scrollbar-thumb:hover {
+					background:rgba(0,0,0,0.55);
+				}
+
+					.news_container > div {
+						scroll-snap-align:start;
+					}
+
+.news_card {
+	display:inline-block;
+	z-index:100;
+	padding-top:10px;
+	padding:40px;
+	margin-left:20px;
+	height:450px;
+	width:340px;
+	border:2px solid rgba(0, 0, 0, 0.12);
+	border-radius:10px;
+	background-color:rgba(255, 255, 255,0.75);
+	box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.news_card:hover {
+	transform:scale(1.05);
+	box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+.news-text {
+	width:520px;
+	font-size:19px;
+	font-family: Calibri;
+	text-align:justify;
+	text-justify: inter-character;
+	word-wrap:break-word;
+	word-spacing:2px;
+	font-weight:bold;
+}
+
+
+/*AWARDS*/
+.accreditation{
+	height:700px;
+	text-align: center;
+	padding: 50px 20px;
+	background-image: linear-gradient(
+	rgba(255, 255, 255, 1),
+	rgba(235, 235, 235, 0.8), 
+	rgba(205, 205, 205, 0.6), 
+	rgba(255, 255, 255, 0.5)
+	),
+	url("church.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+}
+
+	.fog-section {
+	  opacity: 0;
+	  transform: translateY(60px);
+	  filter: blur(6px);
+	  transition: 
+		opacity 0.7s ease-out,
+		transform 0.7s ease-out,
+		filter 0.7s ease-out;
+	}
+	
+		.fog-section.show {
+		  opacity: 1;
+		  transform: translateY(0);
+		  filter: blur(0);
+		}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #F8F9F7;
+  padding: 30px;
+  padding-top:0px;
+  padding-bottom:40px;
+  width: 200px;
+  height:100px;
+  border-style:ridge;
+  border-width:15px;
+  border-color: #1C2A44;
+  border-radius: 3px;
+  color:black;
+  box-shadow: 0 8px 20px rgba(0,200,0,0.08);
+  text-shadow: 2px 2px 9px gray;
+  transition: transform 0.4s ease;
+}
+
+	.card:hover {
+	  transform: translateY(-11px);
+	  cursor: default;
+	}
+		.card h3 {
+		  font-size: 22px;
+		  font-weight: 700;
+		  letter-spacing: 1px;
+		  padding-top:0px;	
+		  margin-top: 0px;
+		  color:#1E2E2E;
+		}
+		}
+
+			.card span {
+			  font-size: 14px;
+			  opacity: 0.8;
+			}
+
+
+
+.accreditation-section {
+    display: flex;
+    align-items: center;  
+    justify-content: center;  
+    gap: 110px; 
+	margin-top:90px;
+	
+}
+	
+.accreditation-image {
+    height:410px ;
+	width: 620px;
+    background-image:
+    url("Certificates.jpg");
+    background-position:center ;
+	background-size:contain;
+    background-repeat: no-repeat;
+    border-radius: 3px;
+
+}
+
+.accreditation-text {
+	width:520px;
+	font-size:19px;
+	font-family: Calibri;
+	text-align:justify;
+	text-justify: inter-character;
+	word-wrap:break-word;
+	word-spacing:2px;
+	font-weight:bold;
+}

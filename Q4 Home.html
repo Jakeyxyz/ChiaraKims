@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<link rel="stylesheet" href="Stylecode.css">
+		<title>Home - Nuestra Senora De Aranzazu Parochial School</title>
+	</head>
+
+<body>
+
+	<!-- NAVIGATION BAR-->
+
+	<header>
+		<div class="logos">
+		<img src="Logo.png">
+		<img src="9_Logo.png">
+		</div>
+	</header>
+	
+	
+	<nav class="container">		
+		<a href="Q4 Home.html"><b>HOME</b></a>
+		<a href="Q4 Subjects.html"><b>SUBJECTS</b></a>
+		<a href="Q4 Facilities.html"><b>FACILITIES</b></a>
+		<a href="Q4 About us.html"><b>MORE ABOUT US</b></a>
+		<a href="Q4 Contact.html"><b>CONTACT</b></a>
+	</nav>
+	
+	
+	<!--MAIN INTERFACE-->
+	
+	<section class="Background">
+		<h1> WELCOME TO ARANZAZU</h1>
+	</section>
+			
+			
+
+	<h3 class="titles" style="margin-bottom:25px;"> NUESTRA SEÑORA DE ARANZAZU PAROCHIAL SCHOOL </h3>
+
+		
+	<main>
+	
+		
+		<h3 class="titles"> CAMPUS EVENTS & NEWS </h3>
+		<article class="news">
+	<section class="fog-section">
+			<div class="news_container">
+			
+			<div class="news_card">
+				<h4>JS Promenade</h4>
+				<p>Soon, the Grade 10 and Grade 12 students will celebrate their much-awaited
+Promenade on March 20. As the special day approaches, everyone is excited and busy preparing for this memorable event. The students are ready to showcase their beautiful and handsome outfits with full confidence, grace, and pride. It will surely be a night filled with elegance, joy, laughter, and unforgettable memories.</p>
+				<span>March 20, 2026</span>					
+				</div>
+				
+				<div class="news_card"> 
+				<h4>GRADE 9 FESTIVAL DANCE</h4>
+				<p>Students will present their long-awaited festival dance after school. This Festival Dance has Religious and Non-Religious festivals mixed that come from different regions of the Philippines. And they have been preparing for a long time teachers, students are invited to watch this amazing festival dance</p><br><br>
+				<span>March 5, 2026</span>
+				</div>
+				
+				
+				<div class="news_card">
+				<h4>Solemn Declaration of Nuestra Señora De Aranzazu as National Shrine</h4>
+				<p>The National Shrine of Our Lady of Aranzazu in San Mateo, Rizal was solemnly declared a National Shrine by the Catholic Bishops' Conference of the Philippines (CBCP) on August 22, 2025. Presided over by Luis Antonio G. Cardinal Tagle, the milestone elevates the historic 1716 church, known for its 2017 pontifical coronation, to a premier site of pilgrimage.</p>
+				<span>December 12, 2015</span>				
+				</div>
+				
+				<div class="news_card"> 
+				<h4>Clearance strictly reinforced</h4>
+				<p>On March 2, Sir Dannyboy Villanueva announced that they will become more strict when it comes to clearance. Anyone with an incomplete clearance will be put under disciplinary probation. This means in their next schoolyear, any offense they do will be considered a major offense.
+</p>
+				<span>March 2, 2026</span>	
+				</div>
+				
+			
+
+			</div>
+		</article>
+	</section>
+		
+
+		<h3 class="titles">ACCREDITATION AND RECOGNITION </h3>
+	
+		
+		<section class="accreditation">
+		<section class="fog-section">
+		
+			<div class="card-container">
+				<div class="card">
+				<h4>Level I Accredited Status</h4>
+				<p>PAASCU</p>
+				<span>April 13, 2012</span>
+				</div>
+
+				<div class="card">
+				<h4>Certificate of Accreditation</h4>
+				<p>Integrated Basic Education Program</p>
+				<span>December 12, 2015</span>
+				</div>
+
+				<div class="card">
+				<h4>Level II Re-accredited Status</h4>
+				<p>PAASCU</p>
+				<span>February 3, 2016</span>
+				</div>
+			</div>
+			
+				<section class="accreditation-section">
+				<article class="accreditation-image"></article> 
+				<div class="accreditation-text"> 
+				Nuestra Señora De Aranzazu Parochial School takes pride in its accreditation from the Philippine Accrediting Association of Schools,
+				Colleges and Universities (PAASCU), a recognized authority in educational quality assurance. These 
+				accreditations reflect our commitment to maintaining high academic standards qualified faculty, effective
+				student services, and well-developed facilities. Achieving both Level I and Level II accredited status
+				demonstrates our dedication to continuous improvement and excellence in education. Through regular evaluation
+				and quality assurance processes, we ensure that our students receive an education that meets nationally recognized standards.
+				</div>
+				</section>
+				
+				
+		</section>		
+		</section>
+
+<script>
+  const sections = document.querySelectorAll('.fog-section');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, {
+    threshold: 0.3
+  });
+
+  sections.forEach(section => {
+    observer.observe(section);
+  });
+</script>
+
+	</main>
+
+	<!--FOOTER-->
+
+	<footer>
+	<section class="Seperator">
+		<h3 style="margin-top:-20px;">BECOME AN ARANZAN TODAY</h3>
+		
+		<button type="button" style="border-radius:9px;">
+		<a href="Q4 Settings.html" style="color:black; button-redius:8px;">➤APPLY FOR A FORM</a>
+		</button>
+	</section>
+	</footer>
+
+</body>
+</html>
